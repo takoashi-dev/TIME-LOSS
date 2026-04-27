@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Anti-YouTube (Vignette Edition)",
+  "version": "1.2",
+  "description": "視野を狭めて没入を防ぐストイックな時間管理ツール",
+  "permissions": ["storage"],
+  "content_scripts": [
+    {
+      "matches": ["https://www.youtube.com/*"],
+      "js": ["content.js"]
+    }
+  ]
+}
